@@ -1,13 +1,13 @@
 class TugboatCli < Formula
   desc "Command-line interface for Tugboat"
   homepage "https://www.tugboatqa.com"
-  version "2.26.49"
+  version "2.26.50"
   if Hardware::CPU.arm?
     url "https://assets.tugboatqa.com/cli/macos-arm64/tugboat.tar.gz"
-    sha256 "0b370b82f6d2774f2489a2e717f106dadf6bd77f6cf12326618a3c9a192ae1b7"
+    sha256 "e9be121f0cb98757f7a44b5d1487b1ae98d44ab173524482da95753c1ab0341e"
   else
     url "https://assets.tugboatqa.com/cli/macos/tugboat.tar.gz"
-    sha256 "8a6df8465654b7a18d301145ef1d3734a712bb7559d226e47cf6f268cea9248e"
+    sha256 "d9fd8b112b5b72ebfcb97bd44d841a5f61bc8128ad1dd876e0b54283ec7fd41e"
   end
   def install
     bin.install "tugboat"
